@@ -1,4 +1,6 @@
 # Tkinter_project
+
+Tkinter is Python’s built-in toolkit for creating desktop apps with windows, buttons, text fields, and tables. 
  
 ### Billing System
 
